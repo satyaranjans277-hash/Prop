@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Special Proposal 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    button {
+      margin: 10px;
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: white;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.1);
+      background: #ffb6c1;
+    }
+    #content {
+      margin-top: 30px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Choose Your Proposal Style 💌</h1>
+  
+  <div>
+    <button onclick="showContent('romantic')">❤️ Romantic</button>
+    <button onclick="showContent('funny')">😂 Funny</button>
+    <button onclick="showContent('cute')">🌸 Cute</button>
+  </div>
+  
+  <div id="content">Click a button above to see proposal 💕</div>
+  
+  <script>
+    function showContent(type) {
+      let text = "";
+      if(type === "romantic") {
+        text = "Will you be mine forever? ❤️💍";
+      } else if(type === "funny") {
+        text = "Agar haan boli to pizza treat, warna double pizza treat 😅🍕";
+      } else if(type === "cute") {
+        text = "You are the cutest thing ever 🌸🐼 Will you be mine?";
+      }
+      document.getElementById("content").innerHTML = text;
+    }
+  </script>
+</body>
+</html>
